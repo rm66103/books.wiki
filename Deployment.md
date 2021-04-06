@@ -24,5 +24,5 @@ git remote add production https://git.heroku.com/bookshare-prod.git
 
 ## Deploy
 ```
-git remote push production main
+git push production main
 ```
