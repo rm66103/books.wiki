@@ -27,8 +27,14 @@ Ganache is a local blockchain for blockchain local dev & testing.
 
 ### Run Ganache
 
-and get the address of the rpc server.
+Get the address of the rpc server.
+
+![rpc server address](https://i.imgur.com/APJiMUI.png)
 
 ### Connect to Ganache
 
 from [remix IDE](http://remix.ethereum.org/)
+
+add your Ganache server as the remix provider.
+
+![add rpc to remix](https://i.imgur.com/ZMdMkqn.png)
