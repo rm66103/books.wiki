@@ -1,4 +1,4 @@
-## Getting Started
+## Getting Started with Blockchain
 
 ### Install Metamask
 
@@ -14,4 +14,12 @@ Please store in your personal 1pass.
 ### Get some eth
 
 request from a [faucet](https://faucet.dimensions.network/)
+
+## Local Blockchain Development
+
+Download and install **Ganache**.
+
+[download ganache](https://www.trufflesuite.com/ganache)
+
+Ganache is a local blockchain for blockchain local dev & testing.
 
