@@ -5,9 +5,9 @@
 [Metamask download link](https://metamask.io/)
 
 ### Create Metamask account
-=> email
-=> password
-=> secret phrase
+- email
+- password
+- secret phrase
 
 Please store in your personal 1pass.
 
